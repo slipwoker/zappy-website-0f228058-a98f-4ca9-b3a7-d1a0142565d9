@@ -7,73 +7,73 @@
 ## Pages
 
 ### בית
-https://-0f228058.zappy5.app
+https://example.com
 היכנסו לעולם קסום של ספרי ילדים אהובים כמו כספיון ואריה שאהב תות. חנות מובילה לספרי ילדים בעברית לקנייה שמעוררת דמיון ומקרבת משפחות. התחילו לקרוא עוד היום!
 
 ### עולמות סיפור
-https://-0f228058.zappy5.app/story-worlds
+https://example.com/story-worlds
 חפשו עולמות סיפור מופלאים עם ספרי ילדים מומלצים לגיל הרך כמו כספיון. כל סיפור פותח דלת להרפתקאות מרגשות ומפתח אהבת קריאה. גלו את האוצר הבא שלכם!
 
 ### למחנכים
-https://-0f228058.zappy5.app/educators
+https://example.com/educators
 מחנכים, קבלו כלים מעשיים לשילוב ספרי ילדים בעברית לקנייה בכיתה. גלו פעילויות סביב אריה שאהב תות שמעוררות סקרנות ואהבת ספרים. התחילו לעורר השראה!
 
 ### אודות
-https://-0f228058.zappy5.app/about
+https://example.com/about
 מאחורי כל ספר כמו כספיון עומד סיפור של תשוקה לספרות ילדים ישראלית. אנו מביאים לכם ספרי ילדים מומלצים לגיל הרך באוצרות נצחיים. הצטרפו למסע הקסום שלנו!
 
 ### צור קשר
-https://-0f228058.zappy5.app/contact
+https://example.com/contact
 יש לכם שאלה על ספרי ילדים בעברית לקנייה? צרו קשר לגבי אריה שאהב תות או כל ספר אהוב אחר. אנחנו כאן כדי לעזור לכם לבנות ספריית קסם ביתית. כתבו לנו עכשיו!
 
 ### Products
-https://-0f228058.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - ‏ הספרים שלנו
 
 ### Cart
-https://-0f228058.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-0f228058.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-0f228058.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-0f228058.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-0f228058.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-0f228058.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - ‏ הספרים שלנו
 
 ### Category
-https://-0f228058.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - ‏ הספרים שלנו
 
 ### תודה שפניתם אלינו
-https://-0f228058.zappy5.app/thank-you
+https://example.com/thank-you
 ‏ הספרים שלנו - תודה שפניתם אלינו
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-0f228058.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-0f228058.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-0f228058.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -102,8 +102,8 @@ Children's Books / Publishing
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-0f228058.zappy5.app/sitemap.xml
-- Robots: https://-0f228058.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-0f228058.zappy5.app/llms-full.txt
-- Products (JSON): https://-0f228058.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-0f228058.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

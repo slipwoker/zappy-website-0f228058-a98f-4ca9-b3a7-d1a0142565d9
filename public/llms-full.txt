@@ -2,13 +2,13 @@
 
 A children's book store or publishing venture centered around beloved Hebrew children's books such as 'Kaspiyon', 'The Lion Who Loved Strawberries', and 'Good People'. The brand evokes warmth, imagination, and the magic of children's literature, with a focus on classic and cherished Israeli children's stories that resonate with families and young readers.
 
-Source: https://-0f228058.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את הקסם של אריה שאהב תות — הספרים שלנו
 
-URL: https://-0f228058.zappy5.app
+URL: https://example.com
 Description: היכנסו לעולם קסום של ספרי ילדים אהובים כמו כספיון ואריה שאהב תות. חנות מובילה לספרי ילדים בעברית לקנייה שמעוררת דמיון ומקרבת משפחות. התחילו לקרוא עוד היום!
 
 גלו את הקסם של אריה שאהב תות — הספרים שלנו
@@ -549,7 +549,7 @@ Description: היכנסו לעולם קסום של ספרי ילדים אהוב�
 
 ## צללו לעולמות סיפור מלאי דמיון — הספרים שלנו
 
-URL: https://-0f228058.zappy5.app/story-worlds
+URL: https://example.com/story-worlds
 Description: חפשו עולמות סיפור מופלאים עם ספרי ילדים מומלצים לגיל הרך כמו כספיון. כל סיפור פותח דלת להרפתקאות מרגשות ומפתח אהבת קריאה. גלו את האוצר הבא שלכם!
 
 צללו לעולמות סיפור מלאי דמיון — הספרים שלנו
@@ -949,7 +949,7 @@ Description: חפשו עולמות סיפור מופלאים עם ספרי יל�
 
 ## הפכו כל שיעור להרפתקה עם אריה שאהב תות — הספרים שלנו
 
-URL: https://-0f228058.zappy5.app/educators
+URL: https://example.com/educators
 Description: מחנכים, קבלו כלים מעשיים לשילוב ספרי ילדים בעברית לקנייה בכיתה. גלו פעילויות סביב אריה שאהב תות שמעוררות סקרנות ואהבת ספרים. התחילו לעורר השראה!
 
 הפכו כל שיעור להרפתקה עם אריה שאהב תות — הספרים שלנו
@@ -1427,7 +1427,7 @@ Description: מחנכים, קבלו כלים מעשיים לשילוב ספרי 
 
 ## הכירו את הלב מאחורי כספיון ספר ילדים — הספרים שלנו
 
-URL: https://-0f228058.zappy5.app/about
+URL: https://example.com/about
 Description: מאחורי כל ספר כמו כספיון עומד סיפור של תשוקה לספרות ילדים ישראלית. אנו מביאים לכם ספרי ילדים מומלצים לגיל הרך באוצרות נצחיים. הצטרפו למסע הקסום שלנו!
 
 הכירו את הלב מאחורי כספיון ספר ילדים — הספרים שלנו
@@ -1876,7 +1876,7 @@ Description: מאחורי כל ספר כמו כספיון עומד סיפור ש
 
 ## דברו איתנו על אריה שאהב תות ועוד — הספרים שלנו
 
-URL: https://-0f228058.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לכם שאלה על ספרי ילדים בעברית לקנייה? צרו קשר לגבי אריה שאהב תות או כל ספר אהוב אחר. אנחנו כאן כדי לעזור לכם לבנות ספריית קסם ביתית. כתבו לנו עכשיו!
 
 דברו איתנו על אריה שאהב תות ועוד — הספרים שלנו
@@ -2247,7 +2247,7 @@ Description: יש לכם שאלה על ספרי ילדים בעברית לקני
 
 ## מוצרים
 
-URL: https://-0f228058.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - ‏ הספרים שלנו
 
 מוצרים - ‏ הספרים שלנו
@@ -2507,7 +2507,7 @@ Description: המוצרים שלנו - ‏ הספרים שלנו
 
 ## עגלת קניות
 
-URL: https://-0f228058.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - ‏ הספרים שלנו
@@ -2743,7 +2743,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-0f228058.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - ‏ הספרים שלנו
@@ -3165,7 +3165,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-0f228058.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - ‏ הספרים שלנו
@@ -3408,7 +3408,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-0f228058.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - ‏ הספרים שלנו
@@ -3806,7 +3806,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-0f228058.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - ‏ הספרים שלנו
@@ -4066,7 +4066,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-0f228058.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - ‏ הספרים שלנו
@@ -4355,7 +4355,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-0f228058.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - ‏ הספרים שלנו
 
 פרטי המוצר - ‏ הספרים שלנו
@@ -4593,7 +4593,7 @@ Description: פרטי המוצר - ‏ הספרים שלנו
 
 ## מוצרים
 
-URL: https://-0f228058.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - ‏ הספרים שלנו
 
 מוצרים - ‏ הספרים שלנו
@@ -4855,7 +4855,7 @@ Description: מוצרים - ‏ הספרים שלנו
 
 ## מדיניות פרטיות
 
-URL: https://-0f228058.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -5135,7 +5135,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-0f228058.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5424,7 +5424,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-0f228058.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5732,7 +5732,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם אלינו
 
-URL: https://-0f228058.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: ‏ הספרים שלנו - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
