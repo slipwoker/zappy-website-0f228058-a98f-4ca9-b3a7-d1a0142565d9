@@ -1,0 +1,109 @@
+# ‏ הספרים שלנו — Generative Engine Optimization Map
+
+> A children's book store or publishing venture centered around beloved Hebrew children's books such as 'Kaspiyon', 'The Lion Who Loved Strawberries', and 'Good People'. The brand evokes warmth, imagination, and the magic of children's literature, with a focus on classic and cherished Israeli children's stories that resonate with families and young readers.
+
+---
+
+## Pages
+
+### בית
+https://-0f228058.zappy5.app
+היכנסו לעולם קסום של ספרי ילדים אהובים כמו כספיון ואריה שאהב תות. חנות מובילה לספרי ילדים בעברית לקנייה שמעוררת דמיון ומקרבת משפחות. התחילו לקרוא עוד היום!
+
+### עולמות סיפור
+https://-0f228058.zappy5.app/story-worlds
+חפשו עולמות סיפור מופלאים עם ספרי ילדים מומלצים לגיל הרך כמו כספיון. כל סיפור פותח דלת להרפתקאות מרגשות ומפתח אהבת קריאה. גלו את האוצר הבא שלכם!
+
+### למחנכים
+https://-0f228058.zappy5.app/educators
+מחנכים, קבלו כלים מעשיים לשילוב ספרי ילדים בעברית לקנייה בכיתה. גלו פעילויות סביב אריה שאהב תות שמעוררות סקרנות ואהבת ספרים. התחילו לעורר השראה!
+
+### אודות
+https://-0f228058.zappy5.app/about
+מאחורי כל ספר כמו כספיון עומד סיפור של תשוקה לספרות ילדים ישראלית. אנו מביאים לכם ספרי ילדים מומלצים לגיל הרך באוצרות נצחיים. הצטרפו למסע הקסום שלנו!
+
+### צור קשר
+https://-0f228058.zappy5.app/contact
+יש לכם שאלה על ספרי ילדים בעברית לקנייה? צרו קשר לגבי אריה שאהב תות או כל ספר אהוב אחר. אנחנו כאן כדי לעזור לכם לבנות ספריית קסם ביתית. כתבו לנו עכשיו!
+
+### Products
+https://-0f228058.zappy5.app/products
+המוצרים שלנו - ‏ הספרים שלנו
+
+### Cart
+https://-0f228058.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-0f228058.zappy5.app/checkout
+תשלום
+
+### Login
+https://-0f228058.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-0f228058.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-0f228058.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-0f228058.zappy5.app/product/:slug
+פרטי המוצר - ‏ הספרים שלנו
+
+### Category
+https://-0f228058.zappy5.app/category/:slug
+מוצרים - ‏ הספרים שלנו
+
+### תודה שפניתם אלינו
+https://-0f228058.zappy5.app/thank-you
+‏ הספרים שלנו - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-0f228058.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-0f228058.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-0f228058.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About ‏ הספרים שלנו
+A children's book store or publishing venture centered around beloved Hebrew children's books such as 'Kaspiyon', 'The Lion Who Loved Strawberries', and 'Good People'. The brand evokes warmth, imagination, and the magic of children's literature, with a focus on classic and cherished Israeli children's stories that resonate with families and young readers.
+
+## Target Audience
+- ילדים ומשפחות, אוהבי ספרי ילדים
+- ילדים ומשפחות
+- מורים וספרנים
+- ‏אוהבי ספרים
+
+## Industry
+Children's Books / Publishing
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-0f228058.zappy5.app/sitemap.xml
+- Robots: https://-0f228058.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-0f228058.zappy5.app/llms-full.txt
+- Products (JSON): https://-0f228058.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-0f228058.zappy5.app/product-feed.xml
